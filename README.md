@@ -22,7 +22,7 @@ The servo position is continuously adjusted according to the movement of the det
 
 If a face is not detected, the servo returns to its neutral position of **90 degrees**.
 
----
+
 
 ## Demo
 
@@ -32,7 +32,6 @@ A complete hardware demonstration video is available here:
 
 `demo/face-tracking-demo.mp4`
 
----
 
 ## Objectives
 
