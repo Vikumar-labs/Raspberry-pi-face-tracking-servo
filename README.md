@@ -1,5 +1,5 @@
 # Raspberry-pi-face-tracking-servo
-Real-time face tracking and servo control system using Raspberry Pi 4, OpenCV, CVZone, PCA9685 and MG90S servo motor.
+Real-time face tracking and servo control system using Raspberry Pi 4, OpenCV, CVZone, PCA9685 Driver and MG90S servo motor.
 # Real-Time Face Tracking Servo System using Raspberry Pi
 
 A real-time computer vision-based face tracking system that detects a human face from a live camera feed and controls a servo motor to follow the detected face.
